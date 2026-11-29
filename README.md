@@ -13,6 +13,7 @@ Tema 2: Loja virtual
 | _Nome 2_                      | __         |
 | _Nome 3_                      | __         |
 | _Nome 4_                      | __         |
+| _Nome 5_                      | __         |
 
 📋 **Trello:** [_Projeto AV2_](https://trello.com/invite/b/6b0c4eb014348b815ff6e569/ATTI45986190d16485aa9b23f3d3f57dd6505D914EDC/projeto-dev-aws)
 
