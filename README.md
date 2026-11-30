@@ -7,13 +7,14 @@ Tema 2: Loja virtual
 
 ## Equipe
 
-| Integrante                    | Matricula  |
-| ----------------------------- | ---------- |
-| _Jadilson Rodrigues Ferreira_ | _01826199_ |
-| _Nome 2_                      | __         |
-| _Nome 3_                      | __         |
-| _Nome 4_                      | __         |
-| _Nome 5_                      | __         |
+| Integrante                       | Matrícula |
+| -------------------------------- | --------- |
+| André Luiz de Santana Silva      | 01837755  |
+| Enio Enrique Santiago da Silva   | 01851994  |
+| Fernando Vitor Miguel Baracho    | 01845646  |
+| João Gabriel Batista Viana Muniz | 01802624  |
+| Érico André da Silva             | 01123361  |
+| Jadilson Rodrigues Ferreira      | 01826199  |
 
 📋 **Trello:** [_Projeto AV2_](https://trello.com/invite/b/6b0c4eb014348b815ff6e569/ATTI45986190d16485aa9b23f3d3f57dd6505D914EDC/projeto-dev-aws)
 
