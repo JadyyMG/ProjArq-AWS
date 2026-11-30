@@ -113,11 +113,22 @@ _O diagrama de arquitetura será adicionado aqui pelo integrante responsável._
 
 ## 6. Estrutura do repositório
 
-```
+```text
+ProjArq-AWS/
 ├── README.md
-├── docs/
-│   └── apresentacao.pptx
+├── Diagrama Ecommerce.png
+├── Documentação Projeto Sistema De Ecommerce.pdf
+└── AWS_E-Commerce_Architecture.pdf
 ```
+
+### Descrição dos arquivos
+
+| Arquivo | Descrição |
+| --- | --- |
+| `README.md` | Descrição do projeto, equipe, arquitetura e justificativas técnicas. |
+| `Diagrama Ecommerce.png` | Diagrama visual da arquitetura AWS proposta. |
+| `Documentação Projeto Sistema De Ecommerce.pdf` | Documentação técnica completa do projeto. |
+| `AWS_E-Commerce_Architecture.pdf` | Apresentação de slides do projeto em formato PDF. |
 
 ##  Referências
 
